@@ -36,7 +36,15 @@ st.markdown("""
     .stButton>button:hover {
         background-color: #1B5E20;
         color: white;
-    }
+    } 
+        #MainMenu {visibility: hidden;}
+    footer {visibility: hidden;}
+    header {visibility: hidden;}
+    .stDeployButton {display: none;}
+    [data-testid="stToolbar"] {visibility: hidden;}
+    [data-testid="manage-app-button"] {display: none;}
+    [data-testid="stSidebarNav"] {display: none;}
+
 </style>
 """, unsafe_allow_html=True)
 
