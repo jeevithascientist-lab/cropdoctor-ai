@@ -39,7 +39,7 @@ st.markdown("""
     } 
         #MainMenu {visibility: hidden;}
     footer {visibility: hidden;}
-    header {visibility: hidden;}
+    header {background: transparent !important;}
     .stDeployButton {display: none;}
     [data-testid="stToolbar"] {visibility: hidden;}
     [data-testid="manage-app-button"] {display: none;}
